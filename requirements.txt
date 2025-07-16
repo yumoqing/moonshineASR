@@ -1,0 +1,4 @@
+useful-moonshine@git+https://github.com/usefulsensors/moonshine.git
+git+https://git.kaiyuancloud.cn/yumoqing/apppublic
+git+https://git.kaiyuancloud.cn/yumoqing/ahserver
+

@@ -1,0 +1,2 @@
+return await inference(params_kw.audiofile)
+
